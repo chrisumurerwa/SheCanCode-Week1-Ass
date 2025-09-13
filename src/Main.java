@@ -1,0 +1,33 @@
+public class Main{
+
+    public static double add(double a, double b) {
+        return a + b;
+    }
+
+    public static double subtract(double a, double b) {   // corrected method name
+        return a - b;
+    }
+
+    public static double multiply(double a, double b) {   // corrected method name
+        return a * b;
+    }
+
+    public static double divide(double a, double b) {
+        if (b == 0) {
+            System.out.println("Error: division by zero is not allowed");
+            return Double.NaN;   // fixed (Java uses Double.NaN, not double.NAN)
+        }
+        return a / b;
+    }
+
+    public static void main(String[] args) {   // fixed main method signature
+        double num1 = 10.5;
+        double num2 = 2.5;
+
+        System.out.println("Numbers: " + num1 + " and " + num2);
+        System.out.println("Addition: " + add(num1, num2));
+        System.out.println("Subtraction: " + subtract(num1, num2));
+        System.out.println("Multiplication: " + multiply(num1, num2));
+        System.out.println("Division: " + divide(num1, num2));
+    }
+}
